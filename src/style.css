@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("reset.css");
+
+:root {
+  --font-family: "Montserrat", sans-serif;
+  --text-size: 20px;
+  --text-color: #d9d9d9;
+  --gradient-text: linear-gradient(223deg, #237249 0%, #35c66b 100%);
+}
+
+body {
+  font-family: var(--font-family), sans-serif;
+  font-weight: 400;
+  line-height: 163%;
+  letter-spacing: -0.02em;
+  font-size: var(--text-size);
+  color: var(--text-color);
+  background-color: #121517;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header__container {
+  display: flex;
+  align-items: baseline;
+  gap: 94px
+}
+
+a {
+  color: var(--text-color);
+}
+
+h1,
+h2 {
+  font-weight: 800;
+}
+
+.header {
+  padding: 50px 0 80px 0;
+}
+
+
+
+.logo {
+  font-weight: 800;
+  font-size: calc(var(--text-size) * 2);
+  background: var(--gradient-text);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 94px;
+}
+
+.header__link {
+  font-size: 19px;
+  text-shadow: 0 4px 4px  rgba(0, 0, 0, 0.25);
+  transition: color 0.3s ease-in-out;
+}
+
+
